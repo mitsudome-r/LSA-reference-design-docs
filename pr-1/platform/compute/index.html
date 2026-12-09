@@ -919,6 +919,8 @@
       
         
       
+        
+      
     
     
     
@@ -1361,6 +1363,34 @@
     
   
     Safety island
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ntu-golf-cart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NTU golf cart
   
 
     
@@ -2185,6 +2215,47 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#select-the-ecu-type" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Select the ECU type
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#two-computers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two computers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#safety-island" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Safety island
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -2276,11 +2347,53 @@
 
 
 <h1 id="compute">Compute<a class="headerlink" href="#compute" title="Permanent link">#</a></h1>
-<p>This section lists the ECUs that community members tested for low-speed vehicles. They have enough compute for the campus shuttle, without too much headroom. The reference platform uses the NVIDIA Jetson AGX Orin. See <a href="../#compute">Platform</a>.</p>
+<p>This section lists the ECUs that community members tested for low-speed vehicles. They have enough compute for the campus shuttle, without too much headroom. The <a href="../#reference-platform">reference platform</a> uses the NVIDIA Jetson AGX Orin.</p>
+<h2 id="select-the-ecu-type">Select the ECU type<a class="headerlink" href="#select-the-ecu-type" title="Permanent link">#</a></h2>
+<p>Choose the ECU type by the needs of the variant:</p>
 <ul>
-<li><a href="arm/">ARM ECUs</a>: NVIDIA Jetson and other ARM computers. High power efficiency and a compact size.</li>
-<li><a href="x86-64/">x86-64 ECUs</a>: Intel and AMD computers with NVIDIA GPUs. More compute for perception.</li>
+<li>ARM ECUs: high power efficiency, integrated GPU and DLA accelerators, and a compact size. See <a href="arm/">ARM ECUs</a>.</li>
+<li>x86-64 ECUs: more compute for perception, and easier software compatibility. See <a href="x86-64/">x86-64 ECUs</a>.</li>
 </ul>
+<p>For the x86-64 ECUs, these configurations are typical:</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>CPU</th>
+<th>RAM</th>
+<th>GPU</th>
+<th>Storage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High performance</td>
+<td>Intel Core i9-13900K or AMD Ryzen 9 7950X</td>
+<td>64 GB DDR5</td>
+<td>NVIDIA RTX 4090 or RTX A6000</td>
+<td>1 TB NVMe SSD</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td>Intel Core i7-12700K or AMD Ryzen 7 7700X</td>
+<td>32 GB</td>
+<td>NVIDIA RTX 3080 or RTX A4000</td>
+<td>512 GB NVMe SSD</td>
+</tr>
+<tr>
+<td>Minimum</td>
+<td>Intel Core i5-12600K or AMD Ryzen 5 5600X</td>
+<td>16 GB DDR4</td>
+<td>NVIDIA RTX 3060 or T1000</td>
+<td>256 GB SSD</td>
+</tr>
+</tbody>
+</table>
+<p>For a vehicle, use an industrial or vehicle-grade computer, for example the Neousys Nuvo-8108GC, the Advantech MIC-770, or the Crystal Group RS363S.</p>
+<p>For the resources that each variant needs, see <a href="../../integration/#resources-of-each-variant">Resources of each variant</a>.</p>
+<h2 id="two-computers">Two computers<a class="headerlink" href="#two-computers" title="Permanent link">#</a></h2>
+<p>The <a href="../ntu-golf-cart/">NTU golf cart</a> uses two Jetson AGX Orin computers on one LAN. An Advantech AFE-R750 runs Autoware and most sensors, and a Jetson AGX Orin developer kit runs the stereo camera and the vehicle interface. When you split the stack between two computers, check the speed of the link between them, and send only a short list of topics over it.</p>
+<h2 id="safety-island">Safety island<a class="headerlink" href="#safety-island" title="Permanent link">#</a></h2>
 <p>The <a href="../safety-island/">safety island</a> runs on its own controller, the NXP S32Z2. It is not one of these ECUs.</p>
 
 

@@ -919,6 +919,8 @@
       
         
       
+        
+      
     
     
     
@@ -1361,6 +1363,34 @@
     
   
     Safety island
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ntu-golf-cart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NTU golf cart
   
 
     
@@ -2203,10 +2233,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#sensor-positions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sensor positions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-to-select-a-sensor" class="md-nav__link">
     <span class="md-ellipsis">
       
         How to select a sensor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sensors-tested-on-low-speed-vehicles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sensors tested on low-speed vehicles
       
     </span>
   </a>
@@ -2317,7 +2369,7 @@
 
 
 <h1 id="sensors">Sensors<a class="headerlink" href="#sensors" title="Permanent link">#</a></h1>
-<p>This section lists the sensors that the community tested on low-speed vehicles. For the sensors of the reference platform and their positions, see <a href="../#reference-platform">Platform</a>. For the setup of each sensor, see <a href="../../integration/sensors/">Sensors</a> in the Integration section.</p>
+<p>This section lists the sensors that the community tested on low-speed vehicles. It also gives the sensors of the <a href="../#reference-platform">reference platform</a> and their positions. For the setup of each sensor, see <a href="../../integration/sensors/">Sensors</a> in the Integration section.</p>
 <h2 id="sensors-of-the-reference-platform">Sensors of the reference platform<a class="headerlink" href="#sensors-of-the-reference-platform" title="Permanent link">#</a></h2>
 <table>
 <thead>
@@ -2361,14 +2413,104 @@
 </tr>
 </tbody>
 </table>
+<h2 id="sensor-positions">Sensor positions<a class="headerlink" href="#sensor-positions" title="Permanent link">#</a></h2>
+<figure class="aw-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="sensor-layout-title"><title id="sensor-layout-title">A top view of the campus shuttle. The main LiDAR on the roof sees 360 degrees, near-range LiDARs at the front and the rear see the areas next to the shuttle, the front camera looks forward, and two GNSS antennas and the IMU are on the center line.</title><rect class="dots" x="0" y="0" width="900" height="500"/><circle class="group dashed" cx="450" cy="260" r="200"/><path class="area" d="M450 156 L351 57 A140 140 0 0 1 549 57 Z"/><path class="lanelet alt" d="M370 150 A80 80 0 0 1 530 150 Z"/><path class="lanelet alt" d="M370 370 A80 80 0 0 0 530 370 Z"/><rect class="card" x="395" y="150" width="110" height="220" rx="30"/><path class="car-glass" d="M407 192 Q450 180 493 192 L488 212 Q450 204 412 212 Z"/><rect class="car-glass" x="415" y="340" width="70" height="14" rx="5"/><text class="sub" x="450" y="390" text-anchor="middle" dominant-baseline="central">Shuttle</text><rect class="headlight" x="404" y="152" width="16" height="5" rx="2.5"/><rect class="headlight" x="480" y="152" width="16" height="5" rx="2.5"/><rect class="lidar" x="438" y="145" width="24" height="9" rx="4.5"/><rect class="lidar" x="438" y="366" width="24" height="9" rx="4.5"/><rect class="icon" x="443" y="166" width="14" height="9" rx="2"/><circle class="lidar" cx="450" cy="262" r="11"/><circle class="icon" cx="450" cy="228" r="6"/><circle class="icon" cx="450" cy="300" r="6"/><rect class="icon" x="442" y="316" width="16" height="12" rx="3"/><text class="lbl" x="32" y="120" dominant-baseline="central">Near-range LiDAR, front</text><text class="sub" x="32" y="140" dominant-baseline="central">180 degrees or more, blind spots</text><path class="leader" d="M240 130 H360 L438 149"/><text class="lbl" x="32" y="250" dominant-baseline="central">Main LiDAR</text><text class="sub" x="32" y="270" dominant-baseline="central">Roof center, 360 degrees, NDT</text><path class="leader" d="M216 260 H439"/><text class="lbl" x="32" y="420" dominant-baseline="central">Near-range LiDAR, rear</text><text class="sub" x="32" y="440" dominant-baseline="central">Needed to drive backward</text><path class="leader" d="M240 430 H360 L438 372"/><text class="lbl" x="868" y="70" text-anchor="end" dominant-baseline="central">Front camera</text><text class="sub" x="868" y="90" text-anchor="end" dominant-baseline="central">60 to 90 degrees, traffic lights</text><path class="leader" d="M680 80 H600 L457 170"/><text class="lbl" x="868" y="220" text-anchor="end" dominant-baseline="central">GNSS antennas</text><text class="sub" x="868" y="240" text-anchor="end" dominant-baseline="central">1 m or more apart, for the heading</text><path class="leader" d="M660 230 H560 L456 228"/><path class="leader" d="M560 230 L456 300"/><text class="lbl" x="868" y="330" text-anchor="end" dominant-baseline="central">IMU</text><text class="sub" x="868" y="350" text-anchor="end" dominant-baseline="central">Near the rear axle</text><path class="leader" d="M820 340 H560 L458 322"/></svg><figcaption>The sensors of the reference platform and their fields of view, seen from above.</figcaption></figure>
+
+<table>
+<thead>
+<tr>
+<th>Sensor</th>
+<th>Position</th>
+<th>Field of view and purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main LiDAR</td>
+<td>The center of the roof</td>
+<td>360 degrees. Localization with NDT, and object detection up to 50 m or more.</td>
+</tr>
+<tr>
+<td>Near-range LiDARs</td>
+<td>The front and the rear, about 0.5 to 1 m high</td>
+<td>180 degrees or more each. The area next to the shuttle, which the main LiDAR cannot see, and the area behind it.</td>
+</tr>
+<tr>
+<td>Front camera</td>
+<td>Behind the windshield, at the top</td>
+<td>60 to 90 degrees. Traffic lights and road users in front.</td>
+</tr>
+<tr>
+<td>Side cameras</td>
+<td>The left and the right of the roof</td>
+<td>120 degrees or more. Pedestrians and cyclists at the sides. Optional.</td>
+</tr>
+<tr>
+<td>GNSS antennas</td>
+<td>The roof, 1 m or more apart</td>
+<td>The position and the heading</td>
+</tr>
+<tr>
+<td>IMU</td>
+<td>Near the center of the rear axle</td>
+<td>The angular velocity and the acceleration</td>
+</tr>
+</tbody>
+</table>
+<p>Record the position of each sensor in the sensor kit description, and calibrate it. See <a href="../../integration/">Integration</a>.</p>
 <h2 id="how-to-select-a-sensor">How to select a sensor<a class="headerlink" href="#how-to-select-a-sensor" title="Permanent link">#</a></h2>
 <ul>
 <li><strong>ROS 2 driver.</strong> Prefer a sensor that <a href="https://github.com/tier4/nebula">Nebula</a> supports, because Autoware uses Nebula for its sample sensor kits.</li>
-<li><strong>Tested with Autoware.</strong> The tables mark the sensors that community members tested with Autoware.</li>
+<li><strong>Tested with Autoware.</strong> <a href="#sensors-tested-on-low-speed-vehicles">Sensors tested on low-speed vehicles</a> lists the sensors that community members tested with Autoware.</li>
 <li><strong>Time synchronization.</strong> The sensor must support PTP, or the driver must give an accurate time stamp. See <a href="../../integration/#time-synchronization-and-timing-budget">Time synchronization and timing budget</a>.</li>
 <li><strong>Field of view.</strong> The main LiDAR needs 360 degrees for NDT. The near-range LiDARs need a wide vertical field of view, so that they see the ground next to the shuttle.</li>
 <li><strong>Operating domain.</strong> Check the range, the temperature range, and the protection class (IP rating) against the <a href="../../operating-domain/">operating domain</a>.</li>
 </ul>
+<h2 id="sensors-tested-on-low-speed-vehicles">Sensors tested on low-speed vehicles<a class="headerlink" href="#sensors-tested-on-low-speed-vehicles" title="Permanent link">#</a></h2>
+<p>These sensors run with Autoware on the <a href="../ntu-golf-cart/">NTU golf cart</a>, with Autoware 1.5.0 on Jetson AGX Orin computers.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Sensor</th>
+<th>Connection</th>
+<th>Notes from the NTU golf cart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LiDAR</td>
+<td>Velodyne VLP-32C</td>
+<td>Ethernet</td>
+<td>The main LiDAR, for NDT localization</td>
+</tr>
+<tr>
+<td>LiDAR</td>
+<td>Seyond Falcon</td>
+<td>Ethernet</td>
+<td>Time synchronized with PTP. Give it its own network interface for <code>ptp4l</code> and <code>phc2sys</code>.</td>
+</tr>
+<tr>
+<td>Camera</td>
+<td>TIER IV GMSL camera (imx390)</td>
+<td>GMSL2, to the camera inputs of the Jetson</td>
+<td>Three cameras: left, right, and rear. Name each camera by its <code>/dev/v4l/by-path</code> path, so that the order does not change.</td>
+</tr>
+<tr>
+<td>Stereo camera</td>
+<td>Stereolabs ZED X</td>
+<td>GMSL2</td>
+<td>Its built-in IMU replaces a standalone IMU.</td>
+</tr>
+<tr>
+<td>GNSS</td>
+<td>u-blox ZED-F9P</td>
+<td>USB serial</td>
+<td>RTK corrections over NTRIP are optional. Name the device with a udev link.</td>
+</tr>
+</tbody>
+</table>
+<p>The Xsens MTi IMU on CAN did not work on the cart, so it is not in this table.</p>
 <h2 id="sensor-catalog">Sensor catalog<a class="headerlink" href="#sensor-catalog" title="Permanent link">#</a></h2>
 <p>The <a href="https://autowarefoundation.github.io/autoware-documentation/main/reference-design/reference-hw/">reference hardware</a> of the Autoware documentation lists the sensors that have a ROS 2 driver, for example the <a href="https://autowarefoundation.github.io/autoware-documentation/main/reference-design/reference-hw/lidars/">LiDARs</a>, the cameras, the radars, and the GNSS/IMU.</p>
 
